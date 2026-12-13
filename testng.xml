@@ -1,0 +1,9 @@
+<suite name="PlaywrightSuite">
+	<test name="BasicTests">
+		<classes>
+			<class name="tests.BasicTest"/>
+			<class name="tests.LoginTest"/>
+			<class name="tests.LoginTestCase"/>
+		</classes>
+	</test>
+</suite>
