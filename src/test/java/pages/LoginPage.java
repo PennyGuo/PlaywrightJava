@@ -25,12 +25,24 @@ public class LoginPage {
 	}
 	public void enterUsername(String username) {
 		page.fill(usernameInput, username);
-	}	
+	}
 	public void enterPassword(String password) {
 		page.fill(passwordInput, password);
-	}	
+	}
 	public void clickLoginButton() {
 		page.click(loginButton);
-	}	
+	}
+	
+	/**
+     * 完整登录操作（最常用的复用方法）
+     * 其它测试只需要调用这一行即可完成登录
+     */	
+	public HomePage login(String username, String password) {
+		enterUsername(username);
+		enterPassword(password);
+		clickLoginButton();
+		// 登录成功后返回下一个页面对象，方便链式操作
+		return new HomePage(page);
+	}
 
 }
